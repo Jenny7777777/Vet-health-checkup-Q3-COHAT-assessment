@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>洗牙方案併入健康檢查方案 · 可行性與毛利結構評估｜慈愛動物醫院</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FAF5EC; --bg-2:#F2E8D7; --surface:#FFFFFF;
+  --ink:#3A2A21; --ink-soft:#7C6C5E; --ink-faint:#A4978a;
+  --red:#C20E2E; --red-deep:#9C1228;
+  --gold:#B07C24; --gold-soft:#CDA968;
+  --orange:#ED6A1E; --brown:#42291C;
+  --teal:#0E6E66; --teal-soft:#2E9A8E;
+  --line:#E7D9C2; --line-soft:#F0E7D6;
+  --ok:#2E7D52; --ok-bg:#EAF4EC; --ok-line:#BFE0C6;
+  --no:#B23A3A; --no-bg:#FBEFEA; --no-line:#F0CDBE;
+  --shadow:0 1px 2px rgba(66,41,28,.05), 0 8px 28px rgba(66,41,28,.06);
+  --shadow-lift:0 2px 6px rgba(66,41,28,.08), 0 18px 44px rgba(66,41,28,.10);
+  --serif:"Noto Serif TC","Songti TC",serif;
+  --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  --data:"Calibri","Segoe UI",var(--sans);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);
+  font-size:16.5px;line-height:1.82;-webkit-font-smoothing:antialiased;letter-spacing:.01em}
+a{color:var(--red-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+
+.site{position:sticky;top:0;z-index:50;background:rgba(250,245,236,.92);
+  backdrop-filter:saturate(140%) blur(8px);border-bottom:1px solid var(--line)}
+.site .bar{display:flex;align-items:center;gap:16px;padding:11px 24px;max-width:1180px;margin:0 auto}
+.brand{display:flex;flex-direction:column;flex-shrink:0;line-height:1.1}
+.brand .name{font-family:var(--serif);font-weight:700;font-size:17px;color:var(--brown)}
+.brand .tag{font-size:10.5px;color:var(--gold);letter-spacing:.14em;margin-top:2px}
+.nav{margin-left:auto;display:flex;gap:2px;flex-wrap:wrap}
+.nav a{color:var(--ink-soft);font-size:13.5px;font-weight:500;padding:6px 11px;border-radius:999px}
+.nav a:hover{color:var(--brown);background:var(--bg-2);text-decoration:none}
+
+.eyebrow{font-family:var(--data);font-size:12.5px;font-weight:700;letter-spacing:.22em;
+  color:var(--gold);text-transform:uppercase;display:inline-flex;align-items:center;gap:9px;margin:0 0 12px}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--gold);display:inline-block;border-radius:2px}
+.eyebrow.t{color:var(--teal)}.eyebrow.t::before{background:var(--teal)}
+
+h1,h2,h3{font-family:var(--serif);color:var(--brown);font-weight:700;letter-spacing:.01em}
+h1{font-size:clamp(27px,4.4vw,40px);line-height:1.26;margin:.1em 0 .35em}
+h2{font-size:clamp(21px,3vw,27px);line-height:1.32;margin:0 0 .5em}
+h3{font-size:18px;line-height:1.4;margin:0 0 .3em}
+p{margin:0 0 1em}
+.lead{font-size:17.5px;color:var(--ink);max-width:66ch}
+.muted{color:var(--ink-soft)}
+.small{font-size:13.5px}
+.eq{font-family:var(--data);background:#FCF8F0;border:1px dashed var(--line);border-radius:8px;
+  padding:3px 8px;font-variant-numeric:tabular-nums;white-space:nowrap}
+section.block{padding:50px 0;border-top:1px solid var(--line-soft)}
+section.block:first-of-type{border-top:0}
+
+.hero{padding:58px 0 34px}
+.docmeta{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:8px;font-size:13px;color:var(--ink-soft);
+  font-family:var(--data);border-top:1px solid var(--line);padding-top:16px}
+.docmeta b{color:var(--brown);font-weight:700}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.chip{font-family:var(--data);font-size:13.5px;font-weight:600;color:var(--brown);
+  background:var(--surface);border:1px solid var(--line);padding:7px 14px;border-radius:999px;box-shadow:var(--shadow)}
+.chip b{color:var(--red-deep)}
+
+.secnum{display:inline-flex;align-items:center;gap:12px;margin-bottom:10px}
+.secnum .n{flex-shrink:0;width:40px;height:40px;border-radius:10px;background:var(--brown);color:#fff;
+  font-family:var(--serif);font-weight:900;font-size:20px;display:flex;align-items:center;justify-content:center}
+.secnum .lb{font-family:var(--data);font-size:12px;letter-spacing:.2em;color:var(--teal);text-transform:uppercase;font-weight:700}
+
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:var(--shadow)}
+.card .kicker{font-family:var(--data);font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--gold);text-transform:uppercase}
+.card h3{margin-top:7px}
+.card p:last-child{margin-bottom:0}
+.grid{display:grid;gap:18px}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:820px){.g2,.g3,.g4{grid-template-columns:1fr}}
+
+.note{background:#FCF4E4;border:1px solid #EBD9B4;border-left:4px solid var(--gold);
+  border-radius:10px;padding:15px 18px;font-size:15px;color:var(--ink)}
+.note.ok{background:var(--ok-bg);border-color:var(--ok-line);border-left-color:var(--ok)}
+.note.info{background:#EEF4F3;border-color:#CADfdb;border-left-color:var(--teal)}
+.note .t{font-weight:700;color:var(--brown);display:block;margin-bottom:3px}
+.note p:last-child{margin-bottom:0}
+
+.tbl{width:100%;border-collapse:collapse;font-size:14.5px;background:var(--surface);
+  border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.tbl th,.tbl td{padding:11px 13px;text-align:left;border-bottom:1px solid var(--line-soft)}
+.tbl thead th{background:var(--brown);color:#fff;font-weight:600;font-family:var(--sans);letter-spacing:.04em;font-size:13.5px}
+.tbl tbody tr:last-child td{border-bottom:0}
+.tbl tbody tr:nth-child(even){background:#FCF8F0}
+.tbl td.num,.tbl th.num{font-family:var(--data);text-align:right;font-variant-numeric:tabular-nums}
+.tbl tr.sum td{background:var(--bg-2)!important;font-weight:700}
+.tbl .up{color:var(--ok);font-weight:700}
+.tbl .down{color:var(--no);font-weight:700}
+.tbl-wrap{overflow-x:auto}
+.cap{font-size:12.5px;color:var(--ink-faint);margin-top:7px}
+
+.hist{margin-top:10px;border:1px solid var(--line);border-radius:14px;background:var(--surface);
+  box-shadow:var(--shadow);padding:20px 18px 12px}
+.hist .plot{position:relative;display:flex;align-items:flex-end;gap:0;height:172px;
+  border-bottom:2px solid var(--line);margin:0 4px}
+.hist .col{flex:1;display:flex;flex-direction:column-reverse;align-items:center;gap:6px;
+  padding-bottom:6px;position:relative;z-index:3}
+.dot{width:18px;height:18px;border-radius:50%;box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.dot.lo{background:var(--teal)}
+.dot.mid{background:var(--gold-soft)}
+.dot.hi{background:var(--red)}
+.hist .band{position:absolute;top:0;bottom:0;left:0;width:28%;background:rgba(46,154,142,.10);
+  border-right:1px dashed var(--teal-soft);z-index:1}
+.hist .ref{position:absolute;top:-6px;bottom:0;left:50%;width:0;border-left:2px dashed var(--red);z-index:2}
+.hist .reftag{position:absolute;left:50%;top:-10px;transform:translateX(6px);font-family:var(--data);
+  font-size:12px;font-weight:700;color:var(--red);white-space:nowrap;z-index:4}
+.hist .bandtag{position:absolute;left:8px;top:8px;font-family:var(--data);font-size:12px;
+  font-weight:700;color:var(--teal);z-index:4}
+.hist .axis{display:flex;margin:6px 4px 0}
+.hist .axis span{flex:1;text-align:center;font-family:var(--data);font-size:11px;color:var(--ink-faint)}
+.hist .legend{display:flex;gap:18px;flex-wrap:wrap;margin-top:12px;font-size:13px;color:var(--ink-soft)}
+.hist .legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:var(--shadow);text-align:center}
+.kpi .big{font-family:var(--data);font-weight:700;font-size:30px;color:var(--teal);line-height:1.1}
+.kpi .big.r{color:var(--red-deep)}
+.kpi .cap{font-size:13px;color:var(--ink-soft);margin-top:4px}
+
+.map{display:grid;grid-template-columns:1fr 26px 1fr;gap:14px;align-items:stretch}
+@media(max-width:820px){.map{grid-template-columns:1fr}}
+.map .arrow{display:flex;align-items:center;justify-content:center;font-size:22px;color:var(--gold)}
+@media(max-width:820px){.map .arrow{transform:rotate(90deg);height:18px}}
+.blk{border-radius:12px;padding:16px 18px;border:1px solid var(--line);background:var(--surface)}
+.blk .h{font-family:var(--serif);font-weight:700;color:var(--brown);font-size:16px;margin-bottom:4px}
+.blk.core{border-left:4px solid var(--teal)}
+.blk.n1{border-left:4px solid var(--red)}
+.blk.n2{border-left:4px solid var(--gold)}
+.blk .badge{display:inline-block;font-family:var(--data);font-size:11px;font-weight:700;letter-spacing:.06em;
+  padding:2px 9px;border-radius:999px;color:#fff;margin-bottom:6px}
+.badge.b-core{background:var(--teal)}.badge.b-n1{background:var(--red)}.badge.b-n2{background:var(--gold)}
+
+ul.tick{list-style:none;padding:0;margin:.4em 0 0}
+ul.tick li{position:relative;padding-left:24px;margin:.4em 0}
+ul.tick li::before{content:"\2713";position:absolute;left:0;top:0;color:var(--ok);font-weight:700}
+ul.tick.x li::before{content:"\2715";color:var(--no)}
+ul.dot2{padding-left:1.15em;margin:.4em 0}
+ul.dot2 li{margin:.3em 0}
+
+.tagrow{display:flex;flex-wrap:wrap;gap:8px;margin:.4em 0}
+.tag{font-family:var(--data);font-size:12.5px;font-weight:600;padding:4px 11px;border-radius:999px;
+  background:var(--bg-2);color:var(--brown);border:1px solid var(--line)}
+.tag.no{background:var(--no-bg);border-color:var(--no-line);color:var(--no)}
+
+.verdict{display:flex;gap:16px;align-items:center;background:linear-gradient(180deg,#fff,#FCF8F0);
+  border:1px solid var(--line);border-radius:16px;padding:22px 24px;box-shadow:var(--shadow-lift)}
+.verdict .mark{flex-shrink:0;width:54px;height:54px;border-radius:50%;background:var(--ok);color:#fff;
+  display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:700}
+.verdict .vt{font-family:var(--serif);font-weight:700;color:var(--brown);font-size:20px}
+
+.steps{counter-reset:s;display:grid;gap:12px}
+.stepitem{display:flex;gap:14px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);
+  border-radius:12px;padding:15px 18px;box-shadow:var(--shadow)}
+.stepitem .n{counter-increment:s;flex-shrink:0;width:30px;height:30px;border-radius:50%;background:var(--teal);
+  color:#fff;font-family:var(--data);font-weight:700;display:flex;align-items:center;justify-content:center}
+.stepitem .n::before{content:counter(s)}
+.stepitem .bd{flex:1}
+.stepitem .bd b{color:var(--brown)}
+
+.calc{counter-reset:c;display:grid;gap:10px;margin-top:8px}
+.calcitem{display:flex;gap:12px;align-items:flex-start;background:#FCF8F0;border:1px solid var(--line-soft);border-radius:10px;padding:13px 15px}
+.calcitem .s{counter-increment:c;flex-shrink:0;background:var(--gold);color:#fff;font-family:var(--data);font-weight:700;font-size:12.5px;padding:3px 11px;border-radius:999px;letter-spacing:.04em;white-space:nowrap}
+.calcitem .s::before{content:"\6b65\9a5f "counter(c)}
+
+.foot{background:var(--brown);color:#E9DCCB;margin-top:54px}
+.foot .wrap{padding:36px 24px}
+.foot .name{font-family:var(--serif);font-size:18px;color:#fff;font-weight:700}
+.foot .tag{color:var(--gold-soft);font-size:12.5px;letter-spacing:.1em;margin-top:2px}
+.foot .fine{font-size:12.5px;color:#A88F77;margin-top:14px;line-height:1.9}
+.foot hr{border:0;border-top:1px solid rgba(255,255,255,.12);margin:18px 0}
+</style>
+</head>
+<body>
+
+<header class="site"><div class="bar">
+  <div class="brand">
+    <span class="name">慈愛動物醫院</span>
+    <span class="tag">內部評估報告 · INTERNAL</span>
+  </div>
+  <nav class="nav">
+    <a href="#s1">一·緣起</a>
+    <a href="#s2">二·架構</a>
+    <a href="#s3">三·可行性</a>
+    <a href="#s4">四·毛利與定價</a>
+    <a href="#s5">五·待議事項</a>
+    <a href="#s6">六·結論</a>
+  </nav>
+</div></header>
+
+<!-- HERO -->
+<section class="hero"><div class="wrap">
+  <span class="eyebrow t">Feasibility &amp; Margin Assessment · 2026</span>
+  <h1>洗牙方案併入健康檢查方案<br>可行性與毛利結構評估</h1>
+  <p class="lead">本報告評估將現行各院分立、定價分歧的洗牙方案，依健康檢查方案的「核心＋加購（1＋N）」架構予以整併之可行性，並就毛利結構、定價標準化與配套規則提出建議。經分析，<strong>整併在結構、系統與規則三面向皆已具備條件，且於多數院所可提升單案毛利</strong>；落地前須先確認兩項輸入值——洗牙＋麻醉之標準定價，以及獎金計算規則。</p>
+  <div class="facts">
+    <span class="chip">核心折數中位 <b>79折</b>（76–94折）</span>
+    <span class="chip">其他檢查加購 <b>74折 → 85折</b></span>
+    <span class="chip">洗牙＋麻醉單項價（氣麻）<b>3,000–4,000</b></span>
+    <span class="chip">建議定價基準 <b>$3,500</b></span>
+  </div>
+  <div class="docmeta">
+    <span><b>主旨</b>　洗牙方案整併入健康檢查方案之評估</span>
+    <span><b>分類</b>　內部幕僚評估</span>
+    <span><b>狀態</b>　待決策（試算）</span>
+  </div>
+</div></section>
+
+<!-- 一 -->
+<section class="block" id="s1"><div class="wrap">
+  <div class="secnum"><span class="n">一</span><span class="lb">Background · 評估緣起</span></div>
+  <h2>評估緣起</h2>
+  <p class="lead">檢視洗牙活動之實際資料，可見兩項結構性問題，且二者皆為健康檢查方案推行「化繁為簡」時所欲處理之對象。整併之提案，係延續同一治理方向。</p>
+
+  <div class="grid g2" style="margin-top:8px">
+    <div class="card">
+      <div class="kicker">問題一 · 過度複雜</div>
+      <h3>多達 18 種核心定價，各院自定</h3>
+      <p class="small muted">14 院、A／B 兩案，再加犬貓與體重分檔，核心方案即出現 18 種「原價／特價」組合；血檢內容（Chem 10／15／17、是否含 SDMA／TT4）與麻醉方式（含氣麻／含液麻／另計）亦院院不一，櫃台開單與結算須逐院對照。</p>
+    </div>
+    <div class="card">
+      <div class="kicker">問題二 · 折數分歧</div>
+      <h3>核心折數自 76折 分布至 94折</h3>
+      <p class="small muted">以特價÷原價計算，核心折數中位 79折、平均 81折，全距橫跨 76–94折，標準差約 5 個百分點。定價完整之總院／曼哈頓落於 76–80折，定價偏低之院所反而折數較淺，全體缺乏一致之毛利紀律。</p>
+    </div>
+  </div>
+
+  <div class="note" style="margin-top:20px">
+    <span class="t">量能概況</span>
+    <p>就近期一季而言，方案成交約 28 件，其中 B 全套占多數、A 半套少數；部分院所本季掛零。低量能與方案複雜度具相關性，亦屬整併欲改善之對象。</p>
+  </div>
+</div></section>
+
+<!-- 二 -->
+<section class="block" id="s2"><div class="wrap">
+  <div class="secnum"><span class="n">二</span><span class="lb">Decomposition · 整併架構</span></div>
+  <h2>整併架構：1＋N 模組化</h2>
+  <p class="lead">洗牙方案之內容本即由「血檢＋洗牙含麻醉＋其他檢查」構成，與健康檢查方案的「核心＋加購」文法一致。整併後，加購（N）區分為兩類：洗牙＋麻醉採標準化定價（不打折），其餘檢查項目採 85折加購，使價格與折數均可標準化。</p>
+
+  <div class="map" style="margin:22px 0 10px">
+    <div class="blk core">
+      <span class="badge b-core">1 · 核心</span>
+      <div class="h">血檢　→　沿用健康檢查 A／B 核心</div>
+      <p class="small muted" style="margin:0">飼主於 A（半套·Chem10）或 B（全套·Chem15／17，含理學、諮詢與自選檢驗一項）擇一。洗牙方案內之血檢與健檢核心定義相同，毋須於洗牙方案另設血檢價。</p>
+    </div>
+    <div class="arrow">＋</div>
+    <div class="blk n1">
+      <span class="badge b-n1">主 N · 定價加購（不打折）</span>
+      <div class="h">洗牙＋麻醉</div>
+      <p class="small muted" style="margin:0">各院共同主力項目，改採標準化定價、不套用 85折；麻醉方式（氣麻／液麻／另計）、體重加收與超時費用以活動內容備註處理。<em>定價基準詳第四節。</em></p>
+    </div>
+  </div>
+  <div class="map" style="margin:0 0 8px">
+    <div class="blk n2" style="grid-column:1 / -1">
+      <span class="badge b-n2">次 N · 85折加購</span>
+      <div class="h">健檢核心與洗牙＋麻醉以外之其他檢查</div>
+      <p class="small muted" style="margin:0">即各院現行方案明細之其餘檢查項目，<strong>除影像（X 光／超音波）外，亦可能含 SDMA、proBNP 等</strong>。若該項已涵蓋於 B 方案之「自選檢驗一項」，須先行扣除、不重複計入加購，以避免重複折扣。此部分與現行健檢「檢查類 85折」規則完全一致。</p>
+    </div>
+  </div>
+
+  <div class="note info">
+    <span class="t">單一文法，非兩套制度</span>
+    <p>健康檢查方案已採行「核心 75折 ＋ 加購 85折 ＋ 同日同次 ＋ 單價歸零避免重複計價」。洗牙整併後僅需在此文法下新增一條「洗牙＋麻醉定價加購」，其餘規則沿用。</p>
+  </div>
+</div></section>
+
+<!-- 三 -->
+<section class="block" id="s3"><div class="wrap">
+  <div class="secnum"><span class="n">三</span><span class="lb">Feasibility · 可行性</span></div>
+  <h2>可行性評估</h2>
+  <div class="grid g2" style="margin-top:6px">
+    <div class="card"><div class="kicker">結構面</div><h3>血檢本即共用</h3>
+      <p class="small muted">洗牙方案之血檢與健康檢查 A／B 核心為同一組 CBC＋Chem＋電解質。共用後免設第二套血檢價，為整併最關鍵且最單純之一步。</p></div>
+    <div class="card"><div class="kicker">系統面</div><h3>NX 已支援 1＋N</h3>
+      <p class="small muted">方案內項目單價歸零、加購折扣欄填 0.85、三方核對門診費用之 SOP 均屬現成。僅需於「院內活動」新增「洗牙＋麻醉」定價品項。</p></div>
+    <div class="card"><div class="kicker">規則面</div><h3>其他檢查無摩擦</h3>
+      <p class="small muted">影像與 SDMA 等屬「檢查類」，直接適用現行 85折規則；洗牙＋麻醉則以獨立定價處理（非檢查類，不套 85折）。</p></div>
+    <div class="card"><div class="kicker">院方意願</div><h3>多數院所表態願續辦</h3>
+      <p class="small muted">回饋調查中多數院所願續辦，並有院所主動提出「健檢＋加購升級」之 1＋N 式構想。少數表態「否」者係針對<strong>原本獨立之洗牙方案</strong>，並非不願配合整併後之新架構；對該等院所，標準化反而降低推行門檻。</p></div>
+  </div>
+</div></section>
+
+<!-- 四 -->
+<section class="block" id="s4"><div class="wrap">
+  <div class="secnum"><span class="n">四</span><span class="lb">Margin &amp; Pricing · 毛利與定價驗算</span></div>
+  <h2>毛利與定價驗算</h2>
+
+  <h3 style="margin-top:18px;font-size:19px">4.1　核心折數現況</h3>
+  <p>核心折數（特價÷原價）中位 79折、平均 81折，惟離散度甚大：多數集中於 75–80折，少數延伸至 94折。例：核心折數 <span class="eq">9,000 ÷ 11,720 = 76.8折</span>；另一院 <span class="eq">4,800 ÷ 5,100 = 94.1折</span>。下圖呈現其分布。</p>
+
+  <div class="hist">
+    <div class="bandtag">主群 75–80折（10 院）</div>
+    <div class="plot">
+      <div class="band"></div>
+      <div class="ref"></div><div class="reftag">85折（擬議加購基準）</div>
+      <div class="col"><span class="dot lo"></span><span class="dot lo"></span><span class="dot lo"></span><span class="dot lo"></span><span class="dot lo"></span></div>
+      <div class="col"><span class="dot lo"></span><span class="dot lo"></span><span class="dot lo"></span><span class="dot lo"></span></div>
+      <div class="col"><span class="dot lo"></span><span class="dot mid"></span></div>
+      <div class="col"><span class="dot mid"></span></div>
+      <div class="col"><span class="dot mid"></span><span class="dot mid"></span><span class="dot mid"></span></div>
+      <div class="col"></div>
+      <div class="col"><span class="dot hi"></span></div>
+      <div class="col"><span class="dot hi"></span></div>
+      <div class="col"></div>
+      <div class="col"><span class="dot hi"></span></div>
+    </div>
+    <div class="axis">
+      <span>75–77</span><span>77–79</span><span>79–81</span><span>81–83</span><span>83–85</span>
+      <span>85–87</span><span>87–89</span><span>89–91</span><span>91–93</span><span>93–95</span>
+    </div>
+    <div class="legend">
+      <span><i style="background:var(--teal)"></i>≤80折（10 院）</span>
+      <span><i style="background:var(--gold-soft)"></i>80–85折（4 院）</span>
+      <span><i style="background:var(--red)"></i>≥85折（3 院，最遠至 94折）</span>
+    </div>
+  </div>
+  <div class="grid g4" style="margin-top:18px">
+    <div class="kpi"><div class="big">79折</div><div class="cap">核心折數 · 中位數</div></div>
+    <div class="kpi"><div class="big">81折</div><div class="cap">核心折數 · 平均</div></div>
+    <div class="kpi"><div class="big r">76–94折</div><div class="cap">全距</div></div>
+    <div class="kpi"><div class="big r">74折</div><div class="cap">其他檢查加購 · 現況平均</div></div>
+  </div>
+
+  <h3 style="margin-top:36px;font-size:19px">4.2　其他檢查加購：由現況 74折調整為 85折</h3>
+  <p>此部分無須任何假設、可直接由資料成立。現行可比加購之折數介於 67–80折，皆深於 85折。改以 85折定價（<span class="eq">原價 × 0.85</span>）後，所收回之折讓於成本不變下全數轉為毛利。</p>
+  <div class="tbl-wrap" style="margin-top:6px">
+  <table class="tbl">
+    <thead><tr><th>院別</th><th>加購項目</th><th class="num">原價</th><th class="num">×0.85＝85折價</th><th class="num">現特價（折數）</th><th class="num">每件多保留</th></tr></thead>
+    <tbody>
+      <tr><td>台北總院</td><td>腹腔 X 光（3張）</td><td class="num">1,800</td><td class="num">1,530</td><td class="num">1,200（67折）</td><td class="num up">+330（+27.5%）</td></tr>
+      <tr><td>中華分院</td><td>腹腔 X 光（3張）</td><td class="num">1,700</td><td class="num">1,445</td><td class="num">1,190（70折）</td><td class="num up">+255（+21.4%）</td></tr>
+      <tr><td>曼哈頓</td><td>腹腔超音波</td><td class="num">2,000</td><td class="num">1,700</td><td class="num">1,500（75折）</td><td class="num up">+200（+13.3%）</td></tr>
+      <tr><td>台南總院</td><td>牙科 X 光</td><td class="num">3,000</td><td class="num">2,550</td><td class="num">2,400（80折）</td><td class="num up">+150（+6.2%）</td></tr>
+      <tr class="sum"><td colspan="2">合計：現特 6,290 ÷ 原 8,500 ＝ 74.0折</td><td class="num" colspan="2">→ 85折</td><td class="num" colspan="2">每件平均多保留 <span class="up">＋234 元</span></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="cap">另查活動明細，部分院所現行加購折數更深（如胸腔 X 光列為加購 6折），改以 85折時回收幅度更大（原價 1,800 由 1,080 調整至 1,530，+450／+41.7%）。</p>
+
+  <h3 style="margin-top:36px;font-size:19px">4.3　洗牙＋麻醉之定價：可由明細標準化</h3>
+  <p>前次評估曾以「套組原價減同級健檢核心原價」反推洗牙＋麻醉之隱含值，結果離散甚大（最低約 100、最高約 13,200），故判定難以標準化。惟參考各院活動明細之<strong>院內收費分項</strong>，洗牙＋麻醉實已單獨列價；彙整後其價格落於相當狹窄之區間，<strong>可作為標準化定價之依據</strong>。（血檢項目去年以來已調漲，僅供參考；洗牙＋麻醉與影像欄位可採用。）</p>
+  <div class="tbl-wrap" style="margin-top:6px">
+  <table class="tbl">
+    <thead><tr><th>院別</th><th>麻醉方式</th><th class="num">洗牙＋麻醉單項價</th><th>備註</th></tr></thead>
+    <tbody>
+      <tr><td>中山院</td><td>氣麻</td><td class="num">3,000</td><td>10kg 下</td></tr>
+      <tr><td>九如院</td><td>氣麻</td><td class="num">3,000</td><td>30 分；延長每 30 分 +1,500</td></tr>
+      <tr><td>中華院</td><td>氣麻</td><td class="num">3,500</td><td>洗牙 2,500 ＋ 氣麻 1,000</td></tr>
+      <tr><td>高雄院</td><td>氣麻</td><td class="num">4,000</td><td>超 40 分，每半小時 +500</td></tr>
+      <tr><td>仁德院</td><td>氣麻</td><td class="num">4,000</td><td>洗牙 2,000 ＋ 氣麻 2,000</td></tr>
+      <tr class="sum"><td colspan="2">氣麻可比群　中位／平均</td><td class="num">3,500</td><td>全距 3,000–4,000</td></tr>
+      <tr><td>北屯院</td><td>液麻</td><td class="num">2,500</td><td>5kg 以下；每增 1kg +100</td></tr>
+      <tr><td>金華院</td><td>液麻</td><td class="num">3,800</td><td>院長不採氣麻</td></tr>
+      <tr><td>台南總院</td><td>氣麻</td><td class="num">5,000</td><td>含基礎牙周治療（範疇不同，另計）</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="note ok" style="margin-top:14px">
+    <span class="t">結論：可標準化</span>
+    <p>氣麻之洗牙＋麻醉單項價集中於 <strong>3,000–4,000、中位 3,500</strong>，離散度遠低於套組反推值，<strong>可訂定統一定價</strong>。建議：<strong>氣麻基準定價 $3,500（不打折）</strong>；液麻另定（約 2,500–3,800）；含基礎牙周治療者另計（台南總院 $5,000 即屬此類）；體重逾標、麻醉超時依備註加收。實際定價可於量能評估後微調。</p>
+  </div>
+
+  <h3 style="margin-top:36px;font-size:19px">4.4　洗牙＋麻醉改「定價不打折」之毛利效果</h3>
+  <p>三項元件中，毛利槓桿最大者為洗牙＋麻醉：由原先隱含於約 77折之套組，改為定價收費（不打折），折讓由約 23% 收回至 0%。</p>
+  <div class="tbl-wrap" style="margin-top:6px">
+  <table class="tbl">
+    <thead><tr><th>元件</th><th>原作法（隱含於套組）</th><th>新作法</th><th class="num">折讓變化</th></tr></thead>
+    <tbody>
+      <tr><td>血檢</td><td>套組內約 77–81折</td><td>健康檢查核心 75折（另含理學／諮詢／自選）</td><td class="num">略深，回歸標準核心商品</td></tr>
+      <tr><td><strong>洗牙＋麻醉</strong></td><td>套組內約 77折</td><td><strong>定價加購（不打折）</strong></td><td class="num up">折讓 −23% → 回收</td></tr>
+      <tr><td>其他檢查</td><td>套組約 77折／加購 74折</td><td>85折加購</td><td class="num up">折讓 −5～11% → 回收</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3 style="margin-top:36px;font-size:19px">4.5　單案重組試算</h3>
+  <p>採行下列公式，僅扣除健康檢查已涵蓋之內容（含 B 方案之自選檢驗一項），且洗牙＋麻醉不納入 85折：</p>
+  <div class="note info"><span class="t">重組售價公式</span>
+    <p style="font-family:var(--data)"><strong>新售價 ＝ 健檢核心特價(75折) ＋ 洗牙麻醉定價(不打折) ＋ 0.85 ×（其他檢查原價 − 健檢自選已涵蓋部分）</strong></p>
+  </div>
+  <p style="margin-top:14px"><strong>以九如院為例（全套，去年套組特價 6,500）：</strong></p>
+  <div class="calc">
+    <div class="calcitem"><span class="s"></span><div>血檢（Chem17＋離子＋SDMA）對應健康檢查 B 核心 → 中南部 B 特價 <b>3,750</b>（SDMA 可列為自選檢驗，已涵蓋）。</div></div>
+    <div class="calcitem"><span class="s"></span><div>洗牙＋麻醉（氣麻）→ 定價加購、不打折，採建議定價 <b>3,000</b>（該院單項價）。</div></div>
+    <div class="calcitem"><span class="s"></span><div>其他檢查（胸腔 X 光 3 張，原價 2,100）→ 85折 ＝ <span class="eq">0.85 × 2,100 = 1,785</span>。</div></div>
+    <div class="calcitem"><span class="s"></span><div>新售價 ＝ <span class="eq">3,750 + 3,000 + 1,785 = 8,535</span>。</div></div>
+  </div>
+  <div class="tbl-wrap" style="margin-top:16px">
+  <table class="tbl">
+    <thead><tr><th>院別 · 方案</th><th class="num">健檢核心特價</th><th class="num">洗牙麻醉定價</th><th class="num">其他檢查 ×0.85</th><th class="num">新售價</th><th class="num">去年套組特價</th></tr></thead>
+    <tbody>
+      <tr><td>九如院 · B</td><td class="num">3,750</td><td class="num">3,000</td><td class="num">1,785（X光2,100）</td><td class="num"><b>8,535</b></td><td class="num">6,500</td></tr>
+      <tr><td>高雄院 · B</td><td class="num">3,750</td><td class="num">4,000</td><td class="num">0（無影像）</td><td class="num"><b>7,750</b></td><td class="num">6,000</td></tr>
+      <tr><td>中山院 · A</td><td class="num">1,950</td><td class="num">3,000</td><td class="num">1,530（X光1,800）</td><td class="num"><b>6,480</b></td><td class="num">5,000</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="cap">健檢核心採現行健康檢查特價；洗牙＋麻醉採各院單項價作為定價；其他檢查以原價 ×0.85 計。新售價普遍高於去年套組特價，主因為：血檢回歸現行健檢定價（已調漲）、洗牙＋麻醉改定價收費、其他檢查折讓收回，毛利結構因此回正。實際定價可依量能與接受度調整。</p>
+</div></section>
+
+<!-- 五 -->
+<section class="block" id="s5"><div class="wrap">
+  <div class="secnum"><span class="n">五</span><span class="lb">Open item · 待議事項</span></div>
+  <h2>待議事項：獎金計算規則</h2>
+  <p class="lead">現行洗牙方案<strong>未設按件獎金</strong>，僅計入醫師個人業績與醫院團體獎金。整併後，若洗牙案之健檢核心比照健康檢查按件發放（A 200／B 400），將為淨新增之獎金支出，須評估是否相宜。本項維持開放，提供選項供決策。</p>
+  <div class="note" style="margin-top:6px">
+    <span class="t">增量粗估</span>
+    <p>以近期一季約 28 案（A 少數、B 多數）估算，若比照健康檢查按件發放：<span class="eq">4×200 + 24×400 = 10,400 元／季</span>，為系統全體之淨新增按件獎金。絕對金額不大，惟因現行為零，屬新增支出，宜先定調。</p>
+  </div>
+  <div class="grid g2" style="margin-top:16px">
+    <div class="card"><div class="kicker">選項 A</div><h3>比照健康檢查按件（200／400）</h3>
+      <p class="small muted">制度最一致、結算最單純；代價為新增約萬元／季獎金，並須符合獎金辦法之達標前提。</p></div>
+    <div class="card"><div class="kicker">選項 B</div><h3>維持現狀（僅計業績與團體獎金）</h3>
+      <p class="small muted">不增成本；惟須於系統將洗牙案與一般健檢案分流標記，略增結算複雜度，並削弱「單一制度」之效益。</p></div>
+    <div class="card"><div class="kicker">選項 C</div><h3>差異化費率</h3>
+      <p class="small muted">洗牙案之健檢核心給予較低按件獎金（如折半），兼顧激勵與成本。</p></div>
+    <div class="card"><div class="kicker">選項 D</div><h3>僅計達標、不另發按件</h3>
+      <p class="small muted">計入院目標達成率（解鎖團體競賽），惟不觸發按件計酬，激勵集中於團體面。</p></div>
+  </div>
+</div></section>
+
+<!-- 六 -->
+<section class="block" id="s6"><div class="wrap">
+  <div class="secnum"><span class="n">六</span><span class="lb">Conclusion · 結論與建議</span></div>
+  <h2>結論與建議</h2>
+
+  <div class="verdict" style="margin:6px 0 24px">
+    <div class="mark">&#10003;</div>
+    <div>
+      <div class="vt">結論：建議推動整併，於多數院所可提升毛利</div>
+      <p class="small muted" style="margin:.3em 0 0">洗牙方案本即為 1＋N 結構，與健康檢查共用血檢核心；其他檢查改 85折為確定可成立之折讓回收；洗牙＋麻醉改定價不打折為最大之毛利槓桿，且其單項價已可標準化（氣麻基準建議 $3,500）。落地前須確認洗牙＋麻醉定價與獎金規則兩項。</p>
+    </div>
+  </div>
+
+  <h2 style="font-size:22px">整併之效益</h2>
+  <div class="grid g3" style="margin:6px 0 10px">
+    <div class="card"><div class="kicker">01 化繁為簡</div><h3>18 種定價收斂為 4 種</h3><p class="small muted">核心收斂為 A／B × 北／中南共 4 價、折數統一 75折；洗牙採定價、其他檢查採 85折，櫃台毋須逐院對照。</p></div>
+    <div class="card"><div class="kicker">02 折讓回收</div><h3>毛利紀律回正</h3><p class="small muted">其他檢查 74折→85折、洗牙＋麻醉 約77折→定價，兩處折讓回收直接反映於毛利。</p></div>
+    <div class="card"><div class="kicker">03 血檢共用</div><h3>單一價目來源</h3><p class="small muted">免於洗牙方案另設半套／全套血檢價，系統設定、報表與對帳均單純。</p></div>
+    <div class="card"><div class="kicker">04 定價可標準化</div><h3>洗牙＋麻醉有據可循</h3><p class="small muted">明細單項價集中於 3,000–4,000（氣麻），可訂統一基準，麻醉方式與超時以備註處理。</p></div>
+    <div class="card"><div class="kicker">05 專業主導</div><h3>項目建議回歸醫師</h3><p class="small muted">洗牙＋麻醉為主 N、其他檢查為次 N，由醫師依個體差異建議，契合方案核心精神。</p></div>
+    <div class="card"><div class="kicker">06 全年常態</div><h3>由檔期轉為長青加購</h3><p class="small muted">洗牙為各院全年皆有之處置，整併後成為健康檢查之常態加購，而非季度性活動。</p></div>
+  </div>
+
+  <h2 style="margin-top:34px;font-size:22px">後續事項</h2>
+  <div class="steps" style="margin-top:6px">
+    <div class="stepitem"><span class="n"></span><div class="bd"><b>確認規則分流</b>：洗牙＋麻醉採獨立定價（非 85折）；其他檢查（影像／SDMA 等）維持 85折，並先扣除 B 方案自選已涵蓋者。</div></div>
+    <div class="stepitem"><span class="n"></span><div class="bd"><b>核定洗牙＋麻醉定價</b>：以明細單項價為基準（氣麻建議 $3,500、液麻另定），麻醉方式／體重／超時／牙周治療以活動內容備註處理。</div></div>
+    <div class="stepitem"><span class="n"></span><div class="bd"><b>決定獎金規則</b>：於選項 A–D 擇一（詳第五節），確認是否按件、費率與達標前提。</div></div>
+    <div class="stepitem"><span class="n"></span><div class="bd"><b>接成本檔精算毛利率</b>：定價核定後接入成本試算表，輸出各院實際售價與毛利率對照。</div></div>
+    <div class="stepitem"><span class="n"></span><div class="bd"><b>沿用既有制度落地</b>：NX 比照健康檢查開單流程、同日同次、單價歸零、三方核對；KPI 併入現行戰情看板。</div></div>
+  </div>
+
+  <div class="grid g2" style="margin-top:22px">
+    <div class="card">
+      <div class="kicker">維持排除（與現行一致）</div>
+      <ul class="tick x" style="margin-top:4px">
+        <li>拔牙、皮瓣等手術處置 → 另計</li>
+        <li>外送檢驗（細菌培養、病理切片）→ 另計</li>
+        <li>藥品、住院、耗材 → 不適用優惠</li>
+        <li>疾病就診、術前風險評估 → 不得適用健檢／洗牙價</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="kicker">待核定之兩項輸入值</div>
+      <div class="tagrow">
+        <span class="tag no">洗牙＋麻醉定價（建議 $3,500 氣麻）</span>
+        <span class="tag no">獎金規則（A／B／C／D）</span>
+      </div>
+      <p class="small muted" style="margin:.6em 0 0">兩項一經核定，即可將第 4.5 節試算補成確定金額，並輸出各院損益與獎金預算。其餘（血檢共用、其他檢查 85折、系統與 SOP）均已具備。</p>
+    </div>
+  </div>
+
+  <div class="note" style="margin-top:22px">
+    <span class="t">綜述</span>
+    <p>洗牙方案無須另立制度：依「血檢＝核心、洗牙＋麻醉＝定價主 N、其他檢查＝85折次 N」整併入健康檢查之同一文法後，核心毛利紀律回到 75折、其他檢查折讓由 74折收回至 85折、洗牙＋麻醉由約 77折收回至定價，多數院所單案毛利上升、全體一致。洗牙＋麻醉之單項價已證實可標準化（氣麻 3,000–4,000、建議基準 $3,500），剩餘待決者為定價核定與獎金規則。</p>
+  </div>
+</div></section>
+
+<footer class="foot"><div class="wrap">
+  <div class="name">慈愛動物醫院 · 洗牙方案併入健康檢查方案 可行性評估</div>
+  <div class="tag">INTERNAL ASSESSMENT REPORT</div>
+  <hr>
+  <div class="fine">
+    資料來源：洗牙活動方案與明細（含各院院內收費分項）、活動成效統計、回饋調查、健康檢查方案教育訓練、NX 開單結帳 SOP、活動獎金辦法。<br>
+    折數、加購折讓回收、洗牙＋麻醉單項價彙整與單案重組均依原始資料計算；血檢項目價格因調漲僅供參考，洗牙＋麻醉與影像欄位採用。精確毛利率俟定價核定並接入成本試算表後出具。本報告供內部評估與決策參考。
+  </div>
+</div></footer>
+
+<script>
+document.querySelectorAll('.nav a').forEach(function(a){
+  a.addEventListener('click',function(e){
+    var id=a.getAttribute('href');
+    if(id&&id.charAt(0)==='#'){e.preventDefault();var t=document.querySelector(id);
+      if(t)t.scrollIntoView({behavior:'smooth',block:'start'});}
+  });
+});
+</script>
+</body>
+</html>
